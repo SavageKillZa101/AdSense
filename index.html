@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free AI Tools & Generators | Practical AI Solutions</title>
+    <meta name="description" content="Access free AI-powered tools for idea generation, content creation, and problem solving. No registration required.">
+    <meta name="keywords" content="AI tools, free AI generators, AI ideas, AI prompts, AI explanations, content creation">
+    <meta name="author" content="AI Tools Hub">
+    
+    <!-- Open Graph / Social Media Meta Tags -->
+    <meta property="og:title" content="Free AI Tools & Generators">
+    <meta property="og:description" content="Practical AI solutions for creators, writers, and problem solvers.">
+    <meta property="og:type" content="website">
+    
+    <!-- AdSense Note: Add your AdSense code here -->
+    <!-- <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script> -->
+    
+    <style>
+        /* ===== CSS RESET & BASE STYLES ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        :root {
+            --primary-color: #2563eb;
+            --primary-dark: #1d4ed8;
+            --secondary-color: #7c3aed;
+            --text-color: #1f2937;
+            --text-light: #6b7280;
+            --bg-color: #ffffff;
+            --bg-alt: #f9fafb;
+            --border-color: #e5e7eb;
+            --card-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            --transition: all 0.3s ease;
+            
+            /* Dark mode variables */
+            --dark-bg: #111827;
+            --dark-card: #1f2937;
+            --dark-text: #f9fafb;
+            --dark-text-light: #d1d5db;
+            --dark-border: #374151;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            transition: var(--transition);
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        body.dark-mode {
+            background-color: var(--dark-bg);
+            color: var(--dark-text);
+        }
+        
+        /* ===== TYPOGRAPHY ===== */
+        h1, h2, h3, h4 {
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        h2 {
+            font-size: 2rem;
+            margin-top: 2.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid var(--border-color);
+        }
+        
+        .dark-mode h2 {
+            border-bottom-color: var(--dark-border);
+        }
+        
+        h3 {
+            font-size: 1.5rem;
+            margin-top: 1.5rem;
+        }
+        
+        p {
+            margin-bottom: 1.2rem;
+        }
+        
+        a {
+            color: var(--primary-color);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+        
+        .dark-mode a {
+            color: #60a5fa;
+        }
+        
+        a:hover {
+            text-decoration: underline;
+        }
+        
+        /* ===== LAYOUT & CONTAINERS ===== */
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        section {
+            padding: 3rem 0;
+        }
+        
+        /* ===== HEADER & NAVIGATION ===== */
+        header {
+            padding: 1.5rem 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid var(--border-color);
+        }
+        
+        .dark-mode header {
+            border-bottom-color: var(--dark-border);
+        }
+        
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: var(--primary-color);
+        }
+        
+        .dark-mode .logo {
+            color: #60a5fa;
+        }
+        
+        .logo span {
+            color: var(--secondary-color);
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+        }
+        
+        .nav-links a {
+            font-weight: 500;
+        }
+        
+        .theme-toggle {
+            background: none;
+            border: 1px solid var(--border-color);
+            border-radius: 50px;
+            width: 60px;
+            height: 30px;
+            position: relative;
+            cursor: pointer;
+            padding: 3px;
+            background-color: #e5e7eb;
+        }
+        
+        .dark-mode .theme-toggle {
+            background-color: #374151;
+            border-color: var(--dark-border);
+        }
+        
+        .theme-toggle::after {
+            content: '';
+            position: absolute;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background-color: white;
+            top: 2px;
+            left: 3px;
+            transition: transform 0.3s ease;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%231f2937'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z' /%3E%3C/svg%3E");
+            background-size: 16px;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+        
+        .dark-mode .theme-toggle::after {
+            transform: translateX(30px);
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%23ffffff'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z' /%3E%3C/svg%3E");
+        }
+        
+        /* ===== HERO SECTION ===== */
+        .hero {
+            text-align: center;
+            padding: 4rem 0;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            color: var(--text-light);
+            margin-bottom: 2rem;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .dark-mode .hero p {
+            color: var(--dark-text-light);
+        }
+        
+        /* ===== AD CONTAINERS ===== */
+        .ad-container {
+            background-color: var(--bg-alt);
+            border: 1px dashed var(--border-color);
+            border-radius: 8px;
+            padding: 2rem;
+            text-align: center;
+            margin: 2rem 0;
+            min-height: 280px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .dark-mode .ad-container {
+            background-color: var(--dark-card);
+            border-color: var(--dark-border);
+        }
+        
+        .ad-label {
+            font-size: 0.875rem;
+            color: var(--text-light);
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .dark-mode .ad-label {
+            color: var(--dark-text-light);
+        }
+        
+        .ad-placeholder {
+            color: var(--text-light);
+            font-style: italic;
+        }
+        
+        .dark-mode .ad-placeholder {
+            color: var(--dark-text-light);
+        }
+        
+        /* ===== TOOLS SECTION ===== */
+        .tools-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .tool-card {
+            background-color: var(--bg-color);
+            border-radius: 12px;
+            padding: 2rem;
+            box-shadow: var(--card-shadow);
+            transition: var(--transition);
+            border: 1px solid var(--border-color);
+        }
+        
+        .dark-mode .tool-card {
+            background-color: var(--dark-card);
+            border-color: var(--dark-border);
+        }
+        
+        .tool-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+        
+        .tool-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--primary-color);
+        }
+        
+        .tool-card h3 {
+            margin-top: 0;
+        }
+        
+        .tool-input {
+            width: 100%;
+            padding: 0.75rem 1rem;
+            margin: 1rem 0;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: var(--transition);
+            background-color: var(--bg-color);
+            color: var(--text-color);
+        }
+        
+        .dark-mode .tool-input {
+            background-color: var(--dark-card);
+            border-color: var(--dark-border);
+            color: var(--dark-text);
+        }
+        
+        .tool-input:focus {
+            outline: none;
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+        }
+        
+        .btn {
+            display: inline-block;
+            background-color: var(--primary-color);
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 8px;
+            font-weight: 600;
+            border: none;
+            cursor: pointer;
+            transition: var(--transition);
+            font-size: 1rem;
+            margin-top: 0.5rem;
+            width: 100%;
+        }
+        
+        .btn:hover {
+            background-color: var(--primary-dark);
+            text-decoration: none;
+        }
+        
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--primary-color);
+            border: 1px solid var(--primary-color);
+        }
+        
+        .dark-mode .btn-secondary {
+            color: #60a5fa;
+            border-color: #60a5fa;
+        }
+        
+        .btn-secondary:hover {
+            background-color: rgba(37, 99, 235, 0.1);
+        }
+        
+        .output-container {
+            margin-top: 1.5rem;
+            padding: 1.5rem;
+            background-color: var(--bg-alt);
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+            min-height: 150px;
+        }
+        
+        .dark-mode .output-container {
+            background-color: #374151;
+            border-color: var(--dark-border);
+        }
+        
+        .output-text {
+            white-space: pre-line;
+            line-height: 1.6;
+        }
+        
+        /* ===== CONTENT SECTION ===== */
+        .content-section {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .content-section p {
+            margin-bottom: 1.5rem;
+        }
+        
+        /* ===== TRUST & COMPLIANCE ===== */
+        .compliance-section {
+            background-color: var(--bg-alt);
+            border-radius: 12px;
+            padding: 2.5rem;
+            margin-top: 3rem;
+        }
+        
+        .dark-mode .compliance-section {
+            background-color: var(--dark-card);
+        }
+        
+        .compliance-section h2 {
+            border-bottom: none;
+        }
+        
+        .compliance-section h3 {
+            margin-top: 2rem;
+            font-size: 1.3rem;
+        }
+        
+        .compliance-section p {
+            font-size: 0.95rem;
+            color: var(--text-light);
+        }
+        
+        .dark-mode .compliance-section p {
+            color: var(--dark-text-light);
+        }
+        
+        /* ===== FOOTER ===== */
+        footer {
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 3rem;
+            border-top: 1px solid var(--border-color);
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+        
+        .dark-mode footer {
+            border-top-color: var(--dark-border);
+            color: var(--dark-text-light);
+        }
+        
+        /* ===== RESPONSIVE DESIGN ===== */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+            
+            h2 {
+                font-size: 1.7rem;
+            }
+            
+            .nav-links {
+                display: none;
+            }
+            
+            .tools-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .ad-container {
+                min-height: 250px;
+                padding: 1.5rem;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .container {
+                padding: 0 15px;
+            }
+            
+            section {
+                padding: 2rem 0;
+            }
+            
+            .hero {
+                padding: 2.5rem 0;
+            }
+            
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="container">
+        <div class="logo">AI<span>Tools</span></div>
+        <nav class="nav-links">
+            <a href="#tools">Tools</a>
+            <a href="#content">Guide</a>
+            <a href="#compliance">Legal</a>
+        </nav>
+        <button class="theme-toggle" aria-label="Toggle dark mode" id="themeToggle"></button>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero container">
+        <h1>Free AI Tools & Generators for Creators</h1>
+        <p>Access practical AI-powered tools for idea generation, content creation, and problem solving. No registration required. Completely free.</p>
+        <a href="#tools" class="btn" style="width: auto; display: inline-block;">Explore Tools</a>
+    </section>
+
+    <!-- Top Ad Container - Place AdSense code here -->
+    <section class="container">
+        <div class="ad-container">
+            <div class="ad-label">Advertisement</div>
+            <div class="ad-placeholder">
+                <!-- AD SENSE CODE GOES HERE -->
+                <p>AdSense Ad - 728x90 or Responsive</p>
+                <p style="font-size: 0.9rem; margin-top: 1rem;">Replace this with your AdSense code</p>
+                <!-- END AD SENSE CODE -->
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Tools Section -->
+    <section class="container" id="tools">
+        <h2>Interactive AI Generators</h2>
+        <p>Use these tools to generate ideas, prompts, and explanations. All processing happens in your browser - no data is sent to servers.</p>
+        
+        <div class="tools-grid">
+            <!-- AI Idea Generator -->
+            <div class="tool-card">
+                <div class="tool-icon">💡</div>
+                <h3>AI Idea Generator</h3>
+                <p>Generate creative project ideas based on your interests and constraints.</p>
+                <input type="text" class="tool-input" id="ideaTopic" placeholder="Enter a topic or field (e.g., technology, health, education)">
+                <input type="text" class="tool-input" id="ideaConstraint" placeholder="Constraint (e.g., low budget, sustainable, for beginners)">
+                <button class="btn" id="generateIdea">Generate Idea</button>
+                <button class="btn btn-secondary" id="againIdea">Generate Another</button>
+                <div class="output-container">
+                    <div class="output-text" id="ideaOutput">Your AI-generated idea will appear here.</div>
+                </div>
+            </div>
+            
+            <!-- AI Prompt Generator -->
+            <div class="tool-card">
+                <div class="tool-icon">🎨</div>
+                <h3>AI Prompt Generator</h3>
+                <p>Create detailed AI prompts for text generators, image creators, or chatbots.</p>
+                <input type="text" class="tool-input" id="promptType" placeholder="Prompt type (e.g., story, image, analysis)">
+                <input type="text" class="tool-input" id="promptStyle" placeholder="Style (e.g., professional, creative, concise)">
+                <button class="btn" id="generatePrompt">Generate Prompt</button>
+                <button class="btn btn-secondary" id="againPrompt">Generate Another</button>
+                <div class="output-container">
+                    <div class="output-text" id="promptOutput">Your AI-generated prompt will appear here.</div>
+                </div>
+            </div>
+            
+            <!-- AI Explanation Generator -->
+            <div class="tool-card">
+                <div class="tool-icon">📚</div>
+                <h3>AI Explanation Generator</h3>
+                <p>Get simplified explanations of complex topics for different audience levels.</p>
+                <input type="text" class="tool-input" id="explainTopic" placeholder="Topic to explain (e.g., blockchain, photosynthesis)">
+                <select class="tool-input" id="explainLevel">
+                    <option value="beginner">Beginner Level</option>
+                    <option value="intermediate" selected>Intermediate Level</option>
+                    <option value="expert">Expert Level</option>
+                </select>
+                <button class="btn" id="generateExplanation">Generate Explanation</button>
+                <button class="btn btn-secondary" id="againExplanation">Generate Another</button>
+                <div class="output-container">
+                    <div class="output-text" id="explanationOutput">Your AI-generated explanation will appear here.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mid-content Ad Container - Place AdSense code here -->
+    <section class="container">
+        <div class="ad-container">
+            <div class="ad-label">Advertisement</div>
+            <div class="ad-placeholder">
+                <!-- AD SENSE CODE GOES HERE -->
+                <p>AdSense Ad - 728x90 or Responsive</p>
+                <p style="font-size: 0.9rem; margin-top: 1rem;">Replace this with your AdSense code</p>
+                <!-- END AD SENSE CODE -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Content Section -->
+    <section class="container content-section" id="content">
+        <h2>Understanding AI Tools and Their Applications</h2>
+        
+        <p>Artificial Intelligence tools have transformed how we approach problem-solving and creative tasks. These tools leverage algorithms and data patterns to assist with various tasks, from generating ideas to explaining complex concepts. While advanced AI systems require significant computational resources, many useful applications can run directly in your browser without sending data to external servers.</p>
+        
+        <h3>What Are Browser-Based AI Tools?</h3>
+        <p>Browser-based AI tools operate entirely within your web browser using JavaScript. Unlike cloud-based AI services, these tools don't transmit your data to external servers, offering enhanced privacy and immediate results. They use predefined logic patterns, templates, and randomization techniques to simulate AI-like responses. This approach makes AI assistance accessible without subscriptions, registration, or privacy concerns.</p>
+        
+        <h3>Practical Applications of AI Generators</h3>
+        <p>The AI Idea Generator helps overcome creative blocks by combining your inputs with established innovation frameworks. It's particularly useful for entrepreneurs, content creators, and students who need fresh perspectives. By specifying constraints, you force the generator to consider practical limitations, resulting in more implementable ideas.</p>
+        
+        <p>The AI Prompt Generator creates detailed instructions for AI systems. Effective prompting is essential for getting quality outputs from AI assistants. This tool teaches prompt engineering principles through examples, showing how specificity, context, and format requirements improve results. Whether you're working with text generators, image creators, or analytical tools, well-crafted prompts significantly enhance output quality.</p>
+        
+        <h3>Educational Value of Explanation Tools</h3>
+        <p>The AI Explanation Generator demonstrates how to adapt complex information for different audiences. This skill is valuable for educators, communicators, and professionals who need to convey technical information accessibly. The tool shows how the same concept can be explained with varying levels of detail and technical language, helping users develop their explanatory skills.</p>
+        
+        <h3>Ethical Considerations in AI Tool Usage</h3>
+        <p>While AI tools offer significant benefits, responsible usage requires understanding their limitations. Browser-based tools don't learn from your inputs or store your data, which addresses privacy concerns but also means they lack adaptive learning capabilities. These tools work best as thought starters and assistants rather than authoritative sources. Always apply critical thinking to AI-generated content and verify important information through reliable sources.</p>
+        
+        <h3>Maximizing the Value of AI Assistance</h3>
+        <p>To get the most from AI tools, provide clear, specific inputs and experiment with different parameters. Use the "Generate Again" feature to explore multiple possibilities before settling on an output. Combine outputs from different tools – for example, use the Idea Generator to conceptualize a project, then the Prompt Generator to create instructions for executing it. These tools work best as part of a creative process rather than replacements for human judgment and expertise.</p>
+        
+        <p>The accessibility of browser-based AI tools democratizes AI assistance, making it available to anyone with internet access. As these tools evolve, they'll likely incorporate more sophisticated patterns while maintaining the privacy and immediacy that make them valuable. Understanding how to effectively use these tools prepares you for more advanced AI systems while developing skills in problem framing, communication, and creative thinking.</p>
+    </section>
+
+    <!-- Bottom Ad Container - Place AdSense code here -->
+    <section class="container">
+        <div class="ad-container">
+            <div class="ad-label">Advertisement</div>
+            <div class="ad-placeholder">
+                <!-- AD SENSE CODE GOES HERE -->
+                <p>AdSense Ad - 728x90 or Responsive</p>
+                <p style="font-size: 0.9rem; margin-top: 1rem;">Replace this with your AdSense code</p>
+                <!-- END AD SENSE CODE -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust & Compliance Section -->
+    <section class="container compliance-section" id="compliance">
+        <h2>Trust & Compliance</h2>
+        
+        <h3>About This Website</h3>
+        <p>This website provides free, browser-based AI tools for educational and creative purposes. Our tools run entirely in your browser using JavaScript - no data is collected, stored, or transmitted to servers. We aim to make AI concepts accessible while maintaining complete user privacy.</p>
+        
+        <h3>Privacy Policy</h3>
+        <p>We do not collect, store, or process any personal data. All tool interactions happen locally in your browser. We use no cookies for tracking purposes. Any cookies present would be from advertising partners (like Google AdSense) and are governed by their respective privacy policies. We do not have access to or control over these third-party cookies.</p>
+        
+        <h3>Advertising Disclosure</h3>
+        <p>This website displays advertisements through Google AdSense. These ads help support the maintenance and development of free tools. We strive to ensure ads are non-intrusive and relevant. Clicking on ads is optional and at the user's discretion. We may earn commissions from qualifying purchases made through advertised products, but this does not influence our content or tool development.</p>
+        
+        <!-- Affiliate Link Section - Replace with your affiliate links -->
+        <p><strong>Affiliate Links:</strong> Some product recommendations may contain affiliate links. We only recommend products we believe provide value. Purchases through these links may earn us a commission at no extra cost to you.</p>
+        <!-- Example affiliate link - replace with your own -->
+        <!-- <p>Recommended Resource: <a href="https://example.com/affiliate-link">AI Development Course</a> (affiliate link)</p> -->
+        
+        <h3>Cookie Notice</h3>
+        <p>This website itself does not use cookies. However, third-party advertisers (like Google AdSense) may use cookies to serve personalized ads based on your browsing history across websites. You can control cookie settings through your browser preferences. By using this site, you acknowledge that third-party advertisers may use cookies as described.</p>
+        
+        <h3>Content Disclaimer</h3>
+        <p>The tools on this website generate content based on algorithms and templates. Outputs should be considered suggestions rather than authoritative advice. We are not liable for decisions made based on tool outputs. Always verify important information through reliable sources and use critical thinking when applying generated content.</p>
+    </section>
+
+    <!-- Footer -->
+    <footer class="container">
+        <p>© <span id="currentYear"></span> AI Tools Hub. All tools run locally in your browser - no data collection.</p>
+        <p>This website is designed for GitHub Pages hosting.</p>
+        <p style="margin-top: 1rem; font-size: 0.8rem;">
+            <a href="#compliance">Privacy Policy</a> | 
+            <a href="#compliance">Affiliate Disclosure</a> | 
+            <a href="#compliance">Cookie Notice</a>
+        </p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // ===== DOM ELEMENTS =====
+        const themeToggle = document.getElementById('themeToggle');
+        const currentYear = document.getElementById('currentYear');
+        
+        // Tool elements
+        const ideaTopic = document.getElementById('ideaTopic');
+        const ideaConstraint = document.getElementById('ideaConstraint');
+        const generateIdeaBtn = document.getElementById('generateIdea');
+        const againIdeaBtn = document.getElementById('againIdea');
+        const ideaOutput = document.getElementById('ideaOutput');
+        
+        const promptType = document.getElementById('promptType');
+        const promptStyle = document.getElementById('promptStyle');
+        const generatePromptBtn = document.getElementById('generatePrompt');
+        const againPromptBtn = document.getElementById('againPrompt');
+        const promptOutput = document.getElementById('promptOutput');
+        
+        const explainTopic = document.getElementById('explainTopic');
+        const explainLevel = document.getElementById('explainLevel');
+        const generateExplanationBtn = document.getElementById('generateExplanation');
+        const againExplanationBtn = document.getElementById('againExplanation');
+        const explanationOutput = document.getElementById('explanationOutput');
+        
+        // ===== DATA FOR GENERATORS =====
+        // Replace these arrays with your own content for different niches
+        
+        const ideaTemplates = [
+            "Develop a {topic} platform that helps users {action} more efficiently by leveraging {constraint} principles.",
+            "Create a {topic} app that simplifies {action} for beginners while maintaining {constraint} standards.",
+            "Design a {topic} service that connects {action} with {constraint} solutions in innovative ways.",
+            "Build a {topic} tool that automates {action} while prioritizing {constraint} considerations.",
+            "Launch a {topic} community focused on {action} through {constraint} methodologies."
+        ];
+        
+        const ideaActions = [
+            "solve common problems", "manage resources", "learn new skills", 
+            "connect with experts", "track progress", "automate repetitive tasks",
+            "analyze data", "create content", "collaborate remotely", "make informed decisions"
+        ];
+        
+        const promptTemplates = [
+            "Act as a {style} expert in {type}. Provide a comprehensive {type} that covers the key aspects while maintaining a {style} tone. Structure your response with clear sections.",
+            "Generate a {style} {type} focusing on practical applications. Include examples and actionable steps. Use a {style} writing style throughout.",
+            "Create a detailed {type} in a {style} format. Address common challenges and provide solutions. Ensure the {type} is accessible to diverse audiences.",
+            "As a {style} assistant, produce a {type} that balances depth with clarity. Include relevant context and practical implementation guidance.",
+            "Develop a {type} with a {style} approach. Cover fundamental concepts, advanced techniques, and real-world applications in a structured format."
+        ];
+        
+        const explanationTemplates = {
+            beginner: [
+                "{topic} is like {analogy}. In simple terms, it works by {simpleExplanation}. You can think of it as {metaphor}. The main thing to remember is {keyPoint}.",
+                "Let me explain {topic} in everyday language. Imagine {everydayScenario}. {topic} helps with this by {simpleFunction}. The basic idea is {coreConcept}.",
+                "For beginners, {topic} is about {basicDescription}. It's similar to {commonExample} that you already know. The key components are {components}."
+            ],
+            intermediate: [
+                "{topic} involves {detailedExplanation} through processes like {processes}. Key principles include {principles}. Applications typically involve {applications} with considerations for {considerations}.",
+                "At an intermediate level, {topic} can be understood as {technicalDescription}. The mechanism relies on {mechanism} with important factors being {factors}. Common implementations include {implementations}.",
+                "{topic} operates via {operation} with core components being {components}. The methodology typically follows {methodology} with variations based on {variations}. Performance depends on {dependencies}."
+            ],
+            expert: [
+                "{topic} constitutes a sophisticated framework wherein {complexExplanation}. The underlying architecture employs {architecture} with nuanced considerations for {nuances}. Advanced implementations leverage {advancedConcepts} to optimize {optimizations}.",
+                "From an expert perspective, {topic} embodies {expertDescription} predicated on {foundations}. Contemporary research focuses on {researchFocus} with emerging applications in {emergingApplications}. Critical evaluation requires assessment of {evaluationCriteria}.",
+                "The {topic} paradigm integrates {integration} across multiple dimensions. Theoretical underpinnings derive from {theories} while practical implementations manifest as {implementations}. Cutting-edge developments involve {developments} with implications for {implications}."
+            ]
+        };
+        
+        const analogies = [
+            "a library organizing information", "a recipe following steps", "a map guiding navigation",
+            "a factory processing materials", "a conversation exchanging ideas", "a toolbox with specialized instruments",
+            "an ecosystem with interacting parts", "a language expressing concepts", "a network connecting nodes"
+        ];
+        
+        const keyPoints = [
+            "how components interact", "the flow of information", "input and output relationships",
+            "underlying principles", "practical applications", "common challenges and solutions",
+            "efficiency considerations", "scalability factors", "integration possibilities"
+        ];
+        
+        // ===== UTILITY FUNCTIONS =====
+        function getRandomItem(arr) {
+            return arr[Math.floor(Math.random() * arr.length)];
+        }
+        
+        function replacePlaceholders(template, replacements) {
+            let result = template;
+            for (const [key, value] of Object.entries(replacements)) {
+                result = result.replace(new RegExp(`{${key}}`, 'g'), value);
+            }
+            return result;
+        }
+        
+        // ===== GENERATOR FUNCTIONS =====
+        function generateIdea() {
+            const topic = ideaTopic.value.trim() || "technology";
+            const constraint = ideaConstraint.value.trim() || "user-friendly design";
+            const action = getRandomItem(ideaActions);
+            const template = getRandomItem(ideaTemplates);
+            
+            const idea = replacePlaceholders(template, {
+                topic: topic,
+                action: action,
+                constraint: constraint
+            });
+            
+            ideaOutput.textContent = `AI-Generated Idea:\n\n${idea}\n\nPotential Impact: This approach could ${getRandomItem(["save time", "reduce costs", "improve accessibility", "enhance user experience", "promote innovation"])} in the ${topic} field.`;
+        }
+        
+        function generatePrompt() {
+            const type = promptType.value.trim() || "creative writing";
+            const style = promptStyle.value.trim() || "detailed";
+            const template = getRandomItem(promptTemplates);
+            
+            const prompt = replacePlaceholders(template, {
+                type: type,
+                style: style
+            });
+            
+            promptOutput.textContent = `AI-Generated Prompt:\n\n${prompt}\n\nUsage Tips: Use this prompt with AI assistants. For better results, specify: ${getRandomItem(["word count", "target audience", "specific examples", "format requirements", "tone guidelines"])}.`;
+        }
+        
+        function generateExplanation() {
+            const topic = explainTopic.value.trim() || "artificial intelligence";
+            const level = explainLevel.value;
+            const template = getRandomItem(explanationTemplates[level]);
+            const analogy = getRandomItem(analogies);
+            const keyPoint = getRandomItem(keyPoints);
+            
+            const explanation = replacePlaceholders(template, {
+                topic: topic,
+                analogy: analogy,
+                keyPoint: keyPoint,
+                simpleExplanation: `transforming inputs into meaningful outputs`,
+                metaphor: `a helpful assistant that follows patterns`,
+                everydayScenario: `how you might organize your daily tasks`,
+                simpleFunction: `identifying patterns and making predictions`,
+                coreConcept: `machines performing tasks that normally require human intelligence`,
+                detailedExplanation: `algorithmic processing of data patterns`,
+                processes: `data collection, analysis, and pattern recognition`,
+                principles: `learning from examples, adapting to new information, and optimizing outcomes`,
+                applications: `predictive analytics, natural language processing, and automated decision-making`,
+                technicalDescription: `a system that uses statistical models to make predictions or decisions`,
+                mechanism: `neural networks or decision trees trained on large datasets`,
+                factors: `data quality, algorithm selection, and computational resources`,
+                implementations: `recommendation systems, image recognition, and chatbots`,
+                operation: `pattern recognition in multidimensional data spaces`,
+                components: `input layers, hidden processing units, and output mechanisms`,
+                methodology: `supervised, unsupervised, or reinforcement learning paradigms`,
+                variations: `dataset characteristics, problem domain, and performance requirements`,
+                dependencies: `data volume, feature engineering, and hyperparameter tuning`,
+                complexExplanation: `multi-layered transformations across high-dimensional manifolds`,
+                architecture: `deep neural networks with attention mechanisms or transformer blocks`,
+                nuances: `gradient vanishing, overfitting regularization, and interpretability constraints`,
+                advancedConcepts: `adversarial training, meta-learning, or few-shot learning techniques`,
+                optimizations: `inference speed, memory efficiency, and generalization capacity`,
+                expertDescription: `a computational framework for approximating complex functions`,
+                foundations: `statistical learning theory, information theory, and optimization mathematics`,
+                researchFocus: `explainable AI, transfer learning, and neural architecture search`,
+                emergingApplications: `autonomous systems, scientific discovery, and personalized medicine`,
+                evaluationCriteria: `robustness, fairness, and computational complexity`,
+                integration: `symbolic reasoning with connectionist approaches`,
+                theories: `Bayesian inference, causal modeling, and game theory`,
+                developments: `self-supervised learning, neural-symbolic integration, and neuromorphic computing`,
+                implications: `ethical AI deployment, economic restructuring, and human-AI collaboration`
+            });
+            
+            explanationOutput.textContent = `AI-Generated Explanation (${level} level):\n\n${explanation}`;
+        }
+        
+        // ===== EVENT LISTENERS =====
+        // Theme toggle
+        themeToggle.addEventListener('click', () => {
+            document.body.classList.toggle('dark-mode');
+            localStorage.setItem('theme', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+        });
+        
+        // Check for saved theme preference
+        const savedTheme = localStorage.getItem('theme');
+        if (savedTheme === 'dark') {
+            document.body.classList.add('dark-mode');
+        }
+        
+        // Set current year
+        currentYear.textContent = new Date().getFullYear();
+        
+        // Idea generator events
+        generateIdeaBtn.addEventListener('click', generateIdea);
+        againIdeaBtn.addEventListener('click', generateIdea);
+        
+        // Prompt generator events
+        generatePromptBtn.addEventListener('click', generatePrompt);
+        againPromptBtn.addEventListener('click', generatePrompt);
+        
+        // Explanation generator events
+        generateExplanationBtn.addEventListener('click', generateExplanation);
+        againExplanationBtn.addEventListener('click', generateExplanation);
+        
+        // Initialize with some examples
+        window.addEventListener('DOMContentLoaded', () => {
+            // Set some default values for demonstration
+            ideaTopic.value = "health and wellness";
+            ideaConstraint.value = "accessible technology";
+            promptType.value = "marketing strategy";
+            promptStyle.value = "professional";
+            explainTopic.value = "machine learning";
+            
+            // Generate initial examples
+            generateIdea();
+            generatePrompt();
+            generateExplanation();
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // ===== CLONING INSTRUCTIONS =====
+        // To clone this site for a different niche:
+        // 1. Replace all "AI" references with your niche topic
+        // 2. Update the generator data arrays (ideaTemplates, promptTemplates, etc.)
+        // 3. Modify the content section with niche-specific information
+        // 4. Update meta tags, titles, and descriptions
+        // 5. Replace AdSense code with your own
+        // 6. Update affiliate links if applicable
+        // 7. Customize colors by modifying CSS variables if desired
+    </script>
+</body>
+</html>
